@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="https://count.getloli.com/get/@muktiaji13-github-readme?theme=rule34" />
+  <img src="https://camo.githubusercontent.com/a2707f72634d591b146eab9b51395229b039fc961bf5d8843ab21708b68c0e18/68747470733a2f2f636f756e742e6765746c6f6c692e636f6d2f6765742f406d756b7469616a6931332d6769746875622d726561646d653f7468656d653d72756c653334" />
 </p>
 
 ---
